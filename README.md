@@ -16,7 +16,8 @@ Auto-TrajAI/
 │   ├── test_case_4_offset_50m.csv ... test_case_6_offset_50m.csv   # Bộ test lệch 50m
 │   └── test_case_7_offset_100m.csv ... test_case_9_offset_100m.csv # Bộ test lệch 100m
 └── README.md                     # Tài liệu tổng quan & hướng dẫn
-## Hướng dẫn cai dat va khoi chay
+
+## Cài đặt và khởi chạy
 
 1. Cài đặt thư viện:
 pip install -r requirements.txt
